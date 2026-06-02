@@ -1,0 +1,124 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My First Web Page</title>
+
+<style>
+body{
+    text-align:center;
+    font-family: Arial, sans-serif;
+    background-color:white;
+}
+
+h1{
+    color:blue;
+}
+
+h2{
+    color:#2f4f4f;
+}
+
+table{
+    border-collapse:collapse;
+    margin:20px 0;
+}
+
+table, th, td{
+    border:1px solid black;
+    padding:5px;
+}
+
+.container{
+    display:flex;
+    justify-content:flex-start;
+    gap:50px;
+    margin-left:50px;
+}
+
+form{
+    border:1px solid gray;
+    width:220px;
+    padding:15px;
+}
+
+input, textarea{
+    width:150px;
+    margin:5px;
+}
+
+button{
+    background:blue;
+    color:white;
+    border:none;
+    padding:5px 10px;
+    cursor:pointer;
+}
+
+.footer{
+    margin-top:50px;
+    color:darkslategray;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<h1>Welcome to My First Web Page</h1>
+
+<p>This is a simple HTML & CSS mini project for beginners.</p>
+
+<p>
+Visit <a href="https://www.google.com">Google</a> for more info.
+</p>
+
+<h2>Student Information</h2>
+
+<div class="container">
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Class</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>Ali</td>
+            <td>10</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td>Sara</td>
+            <td>10</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>Ahmed</td>
+            <td>8</td>
+            <td>80</td>
+        </tr>
+    </table>
+
+</div>
+
+<h2>Contact Form</h2>
+
+<form>
+    <label>Name:</label><br>
+    <input type="text" placeholder="Enter your name"><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" placeholder="Enter your email"><br><br>
+
+    <label>Message:</label><br>
+    <textarea placeholder="Enter your message"></textarea><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+<div class="footer">
+    Programming is not About typing, its about thinking
+</div>
+
+</body>
+</html>
